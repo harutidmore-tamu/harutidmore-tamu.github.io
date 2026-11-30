@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Haru Tidmore, aerospace engineering PhD researcher at Texas A&amp;M. Spacecraft inspection SLAM, collaborative lunar rover navigation, and robotic hardware testing.">
+<meta property="og:title" content="Haru Tidmore | Space Robotics &amp; Navigation">
+<meta property="og:description" content="Spacecraft inspection SLAM, collaborative lunar rover navigation, and robotics experiments.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://harutidmore-tamu.github.io/">
+<meta name="theme-color" content="#f8f6f0">
+<title>Haru Tidmore | Space Robotics &amp; Navigation</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap site-header">
+  <a class="wordmark" href="#main" aria-label="Haru Tidmore, home"><span class="minimal-mark" aria-hidden="true"></span> HARU TIDMORE</a>
+  <nav aria-label="Main navigation"><a href="#about">About</a><a href="#research">Research</a><a href="#skills">Skill tree</a><a href="#experience">Experience</a><a href="#publications">Publications &amp; presentations</a><a href="#service">Service</a></nav>
+</header>
+<main id="main" class="wrap">
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-copy">
+    <p class="label"><span class="status"></span> Aerospace engineering PhD researcher · Texas A&amp;M</p>
+    <h1 id="hero-title">Haru<br>Tidmore<span class="accent">.</span></h1>
+    <p class="hero-field">Space robotics. Navigation under uncertainty.</p>
+    <p class="lede">I develop navigation and mapping methods for free-flying spacecraft inspectors and teams of lunar rovers.</p>
+    <div class="hero-actions"><a class="button" href="#research">Explore my research <span aria-hidden="true">↘</span></a><a class="button button-secondary" href="#publications">Read my work <span aria-hidden="true">↓</span></a></div>
+  </div>
+  <figure class="hero-headshot"><img src="assets/haru-headshot.webp" alt="Portrait of Haru Tidmore in a dark suit" width="1180" height="787" fetchpriority="high" decoding="async">
+    <figcaption class="label">Texas A&amp;M · Aerospace engineering</figcaption></figure>
+</section>
+<section id="about" class="section about" aria-labelledby="about-title">
+  <div class="section-heading"><p class="label"><span class="section-index">01</span> About</p><h2 id="about-title">About me</h2></div>
+  <div class="about-copy"><p>I’m a doctoral researcher in aerospace engineering at Texas A&amp;M University. My work spans probabilistic state estimation, visual navigation, and robotics. I’m particularly interested in the back end of navigation systems: what information measurements add, how to represent their uncertainty, and how to test whether the resulting estimates hold up.</p>
+  <p class="profile-links"><a href="https://lasr.tamu.edu/team/">LASR Lab profile <span aria-hidden="true">↗</span></a><a href="#undergrad">Earlier projects <span aria-hidden="true">↓</span></a></p>
+  <ul class="tags" aria-label="Research interests"><li>Factor graphs</li><li>Visual odometry</li><li>Sensor fusion</li><li>Space robotics</li></ul></div>
+  <details class="personal-photos">
+    <summary>Away from the lab</summary>
+    <div class="personal-photo-grid">
+      <figure class="story-photo"><img src="assets/haru-off-duty.webp" alt="Haru Tidmore sitting indoors and smiling" width="679" height="906" loading="lazy" decoding="async"></figure>
+      <figure class="story-photo"><img src="assets/haru-outdoors.webp" alt="Haru Tidmore standing in a wooded mountain valley" width="679" height="906" loading="lazy" decoding="async"></figure>
+    </div>
+  </details>
+</section>
+<ul class="portfolio-proof" aria-label="Portfolio highlights">
+  <li><a href="#experience"><span class="label">Field experience</span><strong>Two summers at NASA JSC</strong><span aria-hidden="true">↘</span></a></li>
+  <li><a href="#chomer"><span class="label">Hardware delivery</span><strong>CHOMER3 delivered to NASA JSC</strong><span aria-hidden="true">↘</span></a></li>
+  <li><a href="#leadership"><span class="label">Team leadership</span><strong>Back-to-back SAE Micro wins</strong><span aria-hidden="true">↘</span></a></li>
+</ul>
+<section id="research" class="section" aria-labelledby="research-title">
+  <div class="section-heading"><p class="label"><span class="section-index">02</span> Research</p><h2 id="research-title">Current research</h2></div>
+  <article class="research-feature" aria-labelledby="current-title">
+    <div class="research-intro">
+      <p class="label">Featured research / In progress</p>
+      <h3 id="current-title">SLAM for spacecraft and lunar rover teams</h3>
+      <p>How can robots build maps they can trust when their own motion is uncertain? I study that question through simultaneous localization and mapping (SLAM) in two settings: a free-flyer inspecting a spacecraft and rovers navigating together on the lunar surface.</p>
+    </div>
+    <div class="projects featured-projects">
+    <article class="project">
+      <figure class="research-visual">
+        <img src="assets/inspection-slam-reconstruction.webp" alt="Reconstructed spacecraft task board with metallic servicing fixtures on a dark panel" width="647" height="794" loading="lazy" decoding="async">
+        <figcaption><strong>Reconstructed map.</strong> An RGB-D reconstruction of a spacecraft task board and its servicing fixtures.</figcaption>
+      </figure>
+      <div class="project-body"><p class="label">01 / Spacecraft inspection</p><h4 id="inspection-slam">Vision-based spacecraft SLAM</h4><p>I’m developing methods for a free-flying robot to estimate its motion and build a map while inspecting a spacecraft. My focus is on carrying pose uncertainty into the map so it can be used to locate and refine the geometry of servicing fixtures.</p><details class="research-notes">
+          <summary>Methods and validation</summary>
+          <dl>
+            <dt>Approach</dt><dd>Use RGB-D observations and camera poses to reconstruct local surfaces. When an inspection pass revisits known fixtures, use the overlap to estimate how the new submap fits into the prior map.</dd>
+            <dt>What I’m testing</dt><dd>Compare pose estimates from the navigation solution with reference poses to isolate how navigation errors affect surface accuracy and fixture alignment.</dd>
+          </dl>
+        </details></div>
+    </article>
+    <article class="project">
+      <figure class="research-visual">
+        <img src="assets/lunar-surface-project.webp" alt="Lunar surface simulation visualization with colored point returns around the scene" width="901" height="714" loading="lazy" decoding="async">
+        <figcaption><strong>Lunar surface simulation.</strong> Sensor returns in the lunar navigation simulation.</figcaption>
+      </figure>
+      <div class="project-body"><p class="label">02 / Multi-robot autonomy</p><h4 id="lunar-rover-slam">Collaborative lunar rover navigation</h4><p>I’m investigating how rovers can recognize terrain they have both seen and exchange useful constraints to reduce drift. I’m interested in how distributed factor graphs can make that work with limited onboard compute and intermittent communication.</p><details class="research-notes">
+          <summary>Methods and validation</summary>
+          <dl>
+            <dt>Approach</dt><dd>Estimate motion on each rover using inertial and visual measurements. Use repeated observations of natural features to propose constraints between rover trajectories.</dd>
+            <dt>What I’m testing</dt><dd>Compare local-only navigation with collaboration, tracking trajectory drift, computation time, and how much data the rovers have to exchange.</dd>
+          </dl>
+        </details></div>
+    </article>
+    </div>
+    <figure class="evidence-figure vo-detail">
+      <img src="assets/visual-odometry-matches.webp" alt="Two simulated camera frames of a lunar lander connected by colored feature-match lines" width="878" height="304" loading="lazy" decoding="async">
+      <figcaption><strong>Visual odometry.</strong> Feature correspondences between two simulated lunar-scene camera frames.</figcaption>
+    </figure>
+  </article>
+  <h3 class="supporting-title" id="supporting-title">Previous simulation and hardware work</h3>
+  <div class="supporting-projects" aria-labelledby="supporting-title">
+  <article class="feature supporting-manifest" aria-labelledby="manifest-title">
+    <div class="feature-copy">
+      <p class="label">Spacecraft simulation</p>
+      <h4 id="manifest-title">MANIFEST: from simulation to hardware</h4>
+      <p>I was the sole developer of MANIFEST. I built scripts that automatically generate free-flying spacecraft models with six-degree-of-freedom robotic manipulators in Simulink and Simscape Multibody. The generated models include linear-quadratic regulator (LQR) pose controllers. I also implemented basic strapdown inertial navigation with a multiplicative extended Kalman filter (MEKF) and built Gaussian mixture filters.</p>
+      <p>For collision avoidance, I worked on RRT* planning across spacecraft and arm degrees of freedom, accounting for navigation covariance from the inertial filter and relative-velocity uncertainty in the Clohessy–Wiltshire dynamics.</p>
+      <p>I collaborated with Texas A&amp;M’s Robotics and Automation Design (RAD) Lab to verify and validate MANIFEST as a spacecraft simulation and emulation platform. We compared simulated reaction forces and torques with measurements from a UR20 manipulator on the lab’s Robotic Space Simulator. <a href="https://doi.org/10.1109/UR65550.2025.11078121">Read the IEEE validation paper</a>.</p>
+      <p>We used MANIFEST to drive CHOMER hardware experiments on collision response and avoidance, attitude and translation emulation, and docking.</p>
+      <a class="citation-link" href="#docking-case">See the docking experiment <span aria-hidden="true">↓</span></a>
+    </div>
+    <div class="manifest-media">
+    <figure class="manifest-validation">
+      <img src="assets/manifest-rad-validation.webp" alt="The RAD Lab’s physical robotic arm on the left and the MANIFEST simulation of the robotic arm on a NEAR Shoemaker spacecraft model on the right" width="1280" height="720" loading="lazy" decoding="async">
+      <figcaption><strong>Hardware and simulation.</strong> The RAD Lab’s Robotic Space Simulator (left) and MANIFEST’s NEAR Shoemaker model (right). <a href="https://www.researchgate.net/profile/Haru-Tidmore/publication/400072434_OPTIMIZATION_AND_ROBOTICS_FOR_EMULATION_OF_ADVANCED_SPACECRAFT_GNC_CONCEPTS/links/6976e12cf5b9fd48849be98a/OPTIMIZATION-AND-ROBOTICS-FOR-EMULATION-OF-ADVANCED-SPACECRAFT-GN-C-CONCEPTS.pdf#page=65">Haru Tidmore, Texas A&amp;M master’s thesis, Fig. 3.8</a>.</figcaption>
+    </figure>
+    <figure class="manifest-validation">
+      <img src="assets/manifest-rrt-uncertainty.webp" alt="Three-dimensional collision-avoidance path with a search tree and uncertainty ellipsoids in radial, in-track, and cross-track coordinates" width="859" height="741" loading="lazy" decoding="async">
+      <figcaption><strong>Uncertainty-aware collision avoidance.</strong> An RRT* planning example showing the selected path and uncertainty ellipsoids.</figcaption>
+    </figure>
+    </div>
+  </article>
+    <article class="project chomer-project" id="chomer" aria-labelledby="chomer-title">
+      <div class="project-body">
+        <p class="label">Robotics testbed / Delivered to NASA JSC</p>
+        <h4 id="chomer-title">CHOMER motion emulation</h4>
+        <p>CHOMER began as a senior capstone. As chief engineer, I oversaw mechanical design, electronics, and navigation simulation.</p>
+        <p>I went on to lead work on CHOMER3, a six-degree-of-freedom motion emulator for testing spacecraft operations in the lab. Our team delivered it to the SENSS Lab at NASA’s Johnson Space Center.</p>
+        <p id="chomer-mechanical">My hands-on work spanned CAD, geometric dimensioning and tolerancing (GD&amp;T), robot joint design, and electronics design and integration.</p>
+      </div>
+      <div class="chomer-gallery" aria-label="CHOMER in the lab">
+      <figure class="chomer-photo">
+        <img src="assets/chomer-mock-satellite.webp" alt="CHOMER carrying a mock satellite with outstretched solar panels" width="840" height="1120" loading="lazy" decoding="async">
+        <figcaption><strong>Spacecraft mock-up.</strong> CHOMER carrying a mock satellite.</figcaption>
+      </figure>
+      <figure class="chomer-photo">
+        <img src="assets/chomer-three-robots.webp" alt="All three CHOMER robots on the same lab floor" width="840" height="1120" loading="lazy" decoding="async">
+        <figcaption><strong>Three generations.</strong> CHOMER, CHOMER2, and CHOMER3 together in the lab.</figcaption>
+      </figure>
+      <figure class="chomer-photo">
+        <img src="assets/chomer-mechanical-design.webp" alt="CHOMER’s articulated joints and exposed electronics during hardware integration" width="1080" height="1440" loading="lazy" decoding="async">
+        <figcaption><strong>Mechanical design and integration.</strong> The assembled robot shows the joint linkages, electronics, and wiring.</figcaption>
+      </figure>
+      <figure class="chomer-photo">
+        <img src="assets/chomer3-nasa-jsc.webp" alt="Haru Tidmore standing beside CHOMER3 and the STAR robot at NASA Johnson Space Center" width="1080" height="1440" loading="lazy" decoding="async">
+        <figcaption>With CHOMER3 and the STAR robot at NASA Johnson Space Center. I ran GN&amp;C verification and validation test campaigns on STAR.</figcaption>
+      </figure>
+      </div>
+    </article>
+  </div>
+  <article class="docking-case" id="docking-case" aria-labelledby="docking-title">
+    <div>
+      <p class="label">Documented experiment / Master’s thesis</p>
+      <h4 id="docking-title">Closing the loop on a docking maneuver</h4>
+      <p>I connected the simulation to a physical emulator so the controller could respond to a camera-based pose estimate rather than a prescribed trajectory.</p>
+      <a class="citation-link" href="https://www.researchgate.net/profile/Haru-Tidmore/publication/400072434_OPTIMIZATION_AND_ROBOTICS_FOR_EMULATION_OF_ADVANCED_SPACECRAFT_GNC_CONCEPTS/links/6976e12cf5b9fd48849be98a/OPTIMIZATION-AND-ROBOTICS-FOR-EMULATION-OF-ADVANCED-SPACECRAFT-GN-C-CONCEPTS.pdf#page=118">Read the experiment and see the test setup (§5.4) <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="docking-workflow">
+      <p class="label">Camera-in-the-loop workflow</p>
+      <ol><li><strong>Measure</strong><span>CHOMER’s camera estimates the target pose.</span></li><li><strong>Compute</strong><span>MANIFEST updates the simulated controller.</span></li><li><strong>Emulate</strong><span>Commands move CHOMER, closing the loop.</span></li></ol>
+      <figure class="evidence-figure docking-visual">
+        <img src="assets/chomer-vision-in-loop.webp" alt="CHOMER’s camera view of a mock spacecraft target with fiducials and colored detection boxes" width="548" height="416" loading="lazy" decoding="async">
+        <figcaption><strong>Vision in the loop.</strong> Camera detections on the spacecraft mock-up during a CHOMER hardware demo.</figcaption>
+      </figure>
+    </div>
+  </article>
+</section>
+<section id="skills" class="section skills" aria-labelledby="skills-title">
+  <div class="section-heading"><p class="label"><span class="section-index">03</span> Technical background</p><h2 id="skills-title">Skill tree</h2><p class="skills-intro">Explore the tools and methods I’ve used, with links back to the projects where I applied them.</p></div>
+  <div class="skill-root"><span class="skill-root-dot" aria-hidden="true">✦</span><span>Aerospace engineering<span class="skill-root-sub">8 branches · select a branch to expand</span></span></div>
+  <ul class="skill-branches">
+    <li class="skill-node" style="--branch:#356345">
+      <details>
+        <summary><span class="skill-number" aria-hidden="true">01</span><span><span class="skill-name">Simulation &amp; programming</span><span class="skill-sub">Modeling • software • testing</span></span><span class="skill-toggle" aria-hidden="true"></span></summary>
+        <div class="skill-body"><div class="skill-group"><h3>Scientific programming</h3><ul class="tags"><li>Python</li><li>MATLAB</li></ul></div><div class="skill-group"><h3>Simulation &amp; tooling</h3><ul class="tags"><li>Simulink</li><li>Simscape Multibody</li><li>NASA Trick</li><li>Gazebo</li><li>ROS / ROS 2</li></ul></div><div class="skill-group"><h3>Working knowledge</h3><ul class="tags"><li>C++</li><li>Fortran</li></ul></div><div class="skill-evidence"><h3>See the work</h3><ul><li><a href="#manifest-title">MANIFEST simulation <span aria-hidden="true">↗</span></a></li><li><a href="#experience">Flight software and testing <span aria-hidden="true">↗</span></a></li><li><a href="#plasma-cfd">Fortran model modernization <span aria-hidden="true">↗</span></a></li></ul></div></div>
+      </details>
+    </li>
+    <li class="skill-node" style="--branch:#3f6366">
+      <details>
+        <summary><span class="skill-number" aria-hidden="true">02</span><span><span class="skill-name">Hardware &amp; integration</span><span class="skill-sub">Embedded compute • sensing</span></span><span class="skill-toggle" aria-hidden="true"></span></summary>
+        <div class="skill-body"><div class="skill-group"><h3>Computing &amp; prototyping</h3><ul class="tags"><li>Raspberry Pi</li><li>Arduino</li><li>NVIDIA Jetson</li><li>Breadboard prototyping</li></ul></div><div class="skill-group"><h3>Sensors &amp; integration</h3><ul class="tags"><li>IMUs</li><li>Monocular and stereo cameras</li><li>RGB-D cameras</li><li>Camera and IMU integration</li></ul></div><div class="skill-group"><h3>Actuation &amp; testing</h3><ul class="tags"><li>Brushless motor drives</li><li>Encoder integration</li><li>Hardware-in-the-loop testing</li></ul></div><div class="skill-evidence"><h3>See the work</h3><ul><li><a href="#chomer">CHOMER motion emulation <span aria-hidden="true">↗</span></a></li></ul></div></div>
+      </details>
+    </li>
+    <li class="skill-node" style="--branch:#71562f">
+      <details>
+        <summary><span class="skill-number" aria-hidden="true">03</span><span><span class="skill-name">System design</span><span class="skill-sub">Robots • aircraft • spacecraft</span></span><span class="skill-toggle" aria-hidden="true"></span></summary>
+        <div class="skill-body"><div class="skill-group"><h3>Robotics &amp; mechanical design</h3><ul class="tags"><li>CAD</li><li>GD&amp;T</li><li>Robot joint design</li><li>6-DoF motion emulation</li><li>Robot and manipulator integration</li></ul></div><div class="skill-group"><h3>Aircraft</h3><ul class="tags"><li>Aircraft sizing</li><li>Aerodynamics and stability</li><li>Flight testing</li></ul></div><div class="skill-group"><h3>Spacecraft</h3><ul class="tags"><li>Conceptual spacecraft design</li><li>GN&amp;C integration</li><li>Closed-loop verification and validation</li></ul></div><div class="skill-evidence"><h3>See the work</h3><ul><li><a href="#chomer-mechanical">CHOMER mechanical design <span aria-hidden="true">↗</span></a></li><li><a href="#sae-aircraft">SAE aircraft <span aria-hidden="true">↗</span></a></li><li><a href="#experience">NASA JSC experience <span aria-hidden="true">↗</span></a></li></ul></div></div>
+      </details>
+    </li>
+    <li class="skill-node" style="--branch:#6b5542">
+      <details>
+        <summary><span class="skill-number" aria-hidden="true">04</span><span><span class="skill-name">Optimization &amp; control</span><span class="skill-sub">Design trades • motion planning</span></span><span class="skill-toggle" aria-hidden="true"></span></summary>
+        <div class="skill-body"><div class="skill-group"><h3>Design methods</h3><ul class="tags"><li>Multidisciplinary design optimization (MDO)</li><li>Trade studies</li></ul></div><div class="skill-group"><h3>Control &amp; planning</h3><ul class="tags"><li>Optimal control</li><li>Linear-quadratic regulation (LQR)</li><li>RRT* motion planning</li></ul></div><div class="skill-evidence"><h3>See the work</h3><ul><li><a href="#cislunar-mdo">Cislunar spacecraft MDO <span aria-hidden="true">↗</span></a></li><li><a href="#sae-mao">SAE wing planform optimization <span aria-hidden="true">↗</span></a></li><li><a href="#manifest-title">MANIFEST control and planning <span aria-hidden="true">↗</span></a></li></ul></div></div>
+      </details>
+    </li>
+    <li class="skill-node" style="--branch:#465b76">
+      <details>
+        <summary><span class="skill-number" aria-hidden="true">05</span><span><span class="skill-name">Navigation &amp; estimation</span><span class="skill-sub">Filtering • uncertainty</span></span><span class="skill-toggle" aria-hidden="true"></span></summary>
+        <div class="skill-body"><div class="skill-group"><h3>State estimation</h3><ul class="tags"><li>Multiplicative EKFs (MEKFs)</li><li>Unscented Kalman filters (UKFs)</li><li>Gaussian mixtures (GMMs) and mixture filtering</li></ul></div><div class="skill-group"><h3>Measurement processing</h3><ul class="tags"><li>Strapdown inertial navigation</li><li>Sensor fusion</li><li>Residual editing and innovation gating</li><li>Covariance propagation</li><li>Relative navigation</li></ul></div><div class="skill-evidence"><h3>See the work</h3><ul><li><a href="#manifest-title">MANIFEST navigation filters <span aria-hidden="true">↗</span></a></li><li><a href="#experience">NASA relative navigation <span aria-hidden="true">↗</span></a></li></ul></div></div>
+      </details>
+    </li>
+    <li class="skill-node" style="--branch:#46694b">
+      <details>
+        <summary><span class="skill-number" aria-hidden="true">06</span><span><span class="skill-name">Computer vision &amp; SLAM</span><span class="skill-sub">Perception • mapping • smoothing</span></span><span class="skill-toggle" aria-hidden="true"></span></summary>
+        <div class="skill-body"><div class="skill-group"><h3>Visual geometry</h3><ul class="tags"><li>Visual odometry</li><li>Stereo triangulation</li><li>SIFT and ORB features</li><li>Perspective-n-Point (PnP)</li></ul></div><div class="skill-group"><h3>Reconstruction</h3><ul class="tags"><li>RGB-D fusion</li><li>TSDF mapping</li><li>Point-cloud reconstruction</li></ul></div><div class="skill-group"><h3>SLAM back end</h3><ul class="tags"><li>Factor graphs</li><li>Incremental smoothing (iSAM2)</li><li>Multi-robot loop closures</li></ul></div><div class="skill-evidence"><h3>See the work</h3><ul><li><a href="#inspection-slam">Spacecraft inspection SLAM <span aria-hidden="true">↗</span></a></li><li><a href="#lunar-rover-slam">Collaborative lunar rover navigation <span aria-hidden="true">↗</span></a></li></ul></div></div>
+      </details>
+    </li>
+    <li class="skill-node" style="--branch:#645746">
+      <details>
+        <summary><span class="skill-number" aria-hidden="true">07</span><span><span class="skill-name">Experimental methods</span><span class="skill-sub">CFD • research • validation</span></span><span class="skill-toggle" aria-hidden="true"></span></summary>
+        <div class="skill-body"><div class="skill-group"><h3>Modeling &amp; validation</h3><ul class="tags"><li>CFD with STAR-CCM+ and OpenFOAM</li><li>Wind-tunnel validation</li><li>Simulation-to-hardware testing</li></ul></div><div class="skill-group"><h3>Research practice</h3><ul class="tags"><li>Designing repeatable experiments</li><li>Comparing model and test data</li><li>Technical documentation</li></ul></div><div class="skill-evidence"><h3>See the work</h3><ul><li><a href="#sae-aircraft">SAE CFD and wind-tunnel tests <span aria-hidden="true">↗</span></a></li><li><a href="#plasma-cfd">Undergraduate CFD research <span aria-hidden="true">↗</span></a></li><li><a href="#manifest-title">MANIFEST experiments <span aria-hidden="true">↗</span></a></li></ul></div></div>
+      </details>
+    </li>
+    <li class="skill-node" style="--branch:#6e4e66">
+      <details>
+        <summary><span class="skill-number" aria-hidden="true">08</span><span><span class="skill-name">Project leadership</span><span class="skill-sub">Requirements • test teams</span></span><span class="skill-toggle" aria-hidden="true"></span></summary>
+        <div class="skill-body"><div class="skill-group"><h3>Technical leadership</h3><ul class="tags"><li>Requirements writing</li><li>Multidisciplinary design reviews</li><li>Test planning</li></ul></div><div class="skill-group"><h3>Team execution</h3><ul class="tags"><li>Project management</li><li>Scrum coordination</li><li>Sponsorship outreach</li></ul></div><div class="skill-evidence"><h3>See the work</h3><ul><li><a href="#leadership">SAE Aero Design leadership <span aria-hidden="true">↗</span></a></li><li><a href="#chomer">CHOMER motion emulation <span aria-hidden="true">↗</span></a></li></ul></div></div>
+      </details>
+    </li>
+  </ul>
+</section>
+<section id="experience" class="section experience" aria-labelledby="experience-title">
+  <div class="section-heading"><p class="label"><span class="section-index">04</span> Experience</p><h2 id="experience-title">NASA Johnson Space Center</h2></div>
+  <div class="experience-layout">
+  <ol class="timeline">
+    <li>
+      <p class="label">Summer 2026</p>
+      <div>
+        <h3>Graduate Pathways Intern, Spacecraft GN&amp;C Development and Testing</h3>
+        <p>I operated closed-loop guidance, navigation, and control tests for lunar entry, descent, and landing campaigns, supporting hardware and software integration. I designed a payload interface for optical navigation experiments and supported tests of how thruster plumes interact with lunar regolith in a thermal vacuum chamber.</p>
+      </div>
+    </li>
+    <li>
+      <p class="label">Summer 2025</p>
+      <div>
+        <h3>Spacecraft Robotics and GN&amp;C Development and Test Intern</h3>
+        <p>I designed a relative navigation filter, implemented it in flight software, and tested it. I wrote the emulation software that used Trick simulations to drive guidance, navigation, and control verification and validation in the SENSS Lab.</p>
+      </div>
+    </li>
+  </ol>
+  <figure class="story-photo jsc-photo">
+    <img src="assets/jsc-internship.webp" alt="Haru Tidmore working on suspended test hardware at NASA Johnson Space Center" width="710" height="1536" loading="lazy" decoding="async">
+    <figcaption>Working with test hardware during my internship at NASA Johnson Space Center.</figcaption>
+  </figure>
+  </div>
+</section>
+<section id="leadership" class="section leadership" aria-labelledby="leadership-title">
+  <div class="section-heading"><p class="label"><span class="section-index">05</span> Leadership</p><h2 id="leadership-title">Texas A&amp;M SAE Aero Design</h2></div>
+  <div class="sae-leadership-layout">
+  <ol class="timeline" reversed>
+    <li>
+      <p class="label">2024–2025</p>
+      <div><h3>Co-Director</h3><p>Managed the Regular, Micro, and Advanced teams and led sponsorship outreach and fundraising.</p><p class="placement">Team results: Micro 1st overall · Regular 3rd overall · Advanced 4th overall</p><a class="citation-link" href="https://www.tamusaeaero.org/our-history">Texas A&amp;M SAE Aero Design team results <span aria-hidden="true">↗</span></a></div>
+    </li>
+    <li>
+      <p class="label">2023–2024</p>
+      <div><h3>Design Lead</h3><p>Managed the design of six aircraft using Scrum. I coordinated multidisciplinary design optimization, requirements writing, task delegation, and flight tests.</p><p class="placement">Micro Class: 1st overall · 1st technical design report · 1st flight readiness review</p></div>
+    </li>
+    <li>
+      <p class="label">2022–2023</p>
+      <div><h3>Simulation Lead &amp; Aerodynamics, Stability, and Control Team Member</h3><p>I built and maintained the team’s STAR-CCM+ CFD template and validated it against wind-tunnel tests on four airframes.</p><p class="placement">Micro Class: 3rd overall</p></div>
+    </li>
+  </ol>
+  <figure class="story-photo sae-victory">
+    <img src="assets/sae-victory-2024.webp" alt="Texas A&amp;M SAE Aero Design team posing outdoors after its 2024 win" width="1200" height="901" loading="lazy" decoding="async">
+    <figcaption><strong>2024 SAE Aero Design victory.</strong> The Texas A&amp;M team took first overall in Micro Class.</figcaption>
+  </figure>
+  </div>
+  <section class="sae-tools" aria-labelledby="sae-tools-title">
+    <h3 id="sae-tools-title">Aerodynamics and design tools</h3>
+    <div class="sae-tools-grid">
+      <article class="archive-card">
+        <figure class="sae-tool-visual"><img src="assets/sae-mao-wing.webp" alt="Vortex-lattice visualization of a wing planform with trailing wake lines" width="612" height="500" loading="lazy" decoding="async"><figcaption>Wing planform and wake visualization from MAO.</figcaption></figure>
+        <div class="archive-copy"><p class="label">Wing planform trade studies</p><h4 id="sae-mao">Multivariable Aircraft Optimization (MAO)</h4><p>I built MAO to automate wing trade studies for SAE Aero Design. It uses AeroSandbox’s gradient-based optimization and vortex-lattice aerodynamics to compare taper, twist, strakes, and endplates while checking geometry and performance constraints.</p></div>
+      </article>
+      <article class="archive-card">
+        <figure class="sae-tool-visual"><img src="assets/sae-cfd-streamlines.webp" alt="CFD visualization with colored streamlines around a simulated aircraft" width="613" height="345" loading="lazy" decoding="async"><figcaption>Still of simulated flow around an SAE aircraft.</figcaption></figure>
+        <div class="archive-copy"><p class="label">Computational fluid dynamics (CFD)</p><h4>STAR-CCM+ model validation</h4><p>I tested an S1223 wing section in a wind tunnel under conditions representative of our flight regime. Comparing measured lift, drag, and pitching moment with the CFD predictions helped me refine the mesh near the wing surface.</p></div>
+      </article>
+    </div>
+  </section>
+  <details class="sae-field-notes">
+    <summary>2023 competition: after the crash</summary>
+    <div class="sae-crash-pair">
+      <figure class="story-photo">
+        <img src="assets/sae-2023-crash-close.webp" alt="Haru Tidmore smiling while carrying the damaged competition aircraft" width="607" height="1080" loading="lazy" decoding="async">
+        <figcaption>Still smiling while carrying our damaged competition plane.</figcaption>
+      </figure>
+      <figure class="story-photo">
+        <img src="assets/sae-2023-crash-wide.webp" alt="Wider view of Haru carrying the damaged aircraft with teammates nearby" width="810" height="1080" loading="lazy" decoding="async">
+        <figcaption>The wider shot: my teammates had a different reaction.</figcaption>
+      </figure>
+    </div>
+  </details>
+</section>
+<section id="undergrad" class="section undergrad" aria-labelledby="undergrad-title">
+  <div class="section-heading"><p class="label"><span class="section-index">06</span> Earlier work</p><h2 id="undergrad-title">Undergraduate projects</h2></div>
+  <div class="archive-grid">
+    <article class="archive-card">
+      <figure class="archive-media sae-flight-feature">
+        <img src="assets/sae-micro-in-flight.webp" alt="A Micro Class aircraft flying low over a runway, with its shadow visible below" width="1120" height="840" loading="lazy" decoding="async">
+        <figcaption>Micro Class aircraft flying low over the runway.</figcaption>
+      </figure>
+      <div class="sae-aircraft-gallery">
+        <figure class="archive-media"><img src="assets/sae-micro-aircraft.webp" alt="SAE Micro Class aircraft flying just above a runway" width="529" height="196" loading="lazy" decoding="async"><figcaption>Micro Class aircraft in flight.</figcaption></figure>
+        <figure class="archive-media"><img src="assets/sae-aircraft-with-rev.webp" alt="Reveille the collie lying beside a Texas A&amp;M SAE Aero Design aircraft" width="840" height="1120" loading="lazy" decoding="async"><figcaption>Reveille for scale.</figcaption></figure>
+      </div>
+      <div class="archive-copy"><p class="label">01 / Aircraft design</p><h3 id="sae-aircraft">SAE Aero Design: aircraft optimization and testing</h3><p>I built tools to compare wing designs and estimate short takeoff performance. I also maintained the team’s CFD template and used wind-tunnel measurements and flight tests to check our design assumptions.</p></div>
+    </article>
+    <article class="archive-card">
+      
+      <div class="archive-copy"><p class="label">02 / Undergraduate research</p><h3 id="plasma-cfd">Plasma modeling and CFD tools</h3><p>At the Aerospace Lab for Lasers, Electromagnetics and Optics, I updated legacy Fortran models in Python and compared outputs across both implementations. I also wrote a zero-dimensional kinetics program and created OpenFOAM meshing tutorials for other students.</p></div>
+    </article>
+  </div>
+</section>
+<section id="publications" class="section publication" aria-labelledby="publication-title">
+  <div>
+    <div class="section-heading"><p class="label"><span class="section-index">07</span> Research communication</p><h2 id="publication-title">Publications &amp; presentations</h2><p class="skills-intro">Research behind the simulation and hardware work.</p></div>
+    <figure class="story-photo award-photo">
+      <img src="assets/best-poster-2024.webp" alt="Haru Tidmore holding an award beside the six-degree-of-freedom motion emulation poster" width="1050" height="788" loading="lazy" decoding="async">
+      <figcaption><strong>Best Poster, 2024.</strong> Presenting the design and verification of a six-degree-of-freedom motion emulation platform.</figcaption>
+    </figure>
+    <figure class="story-photo poster-photo">
+      <img src="assets/research-poster.webp" alt="Haru Tidmore beside a research poster and tabletop demonstration" width="780" height="1040" loading="lazy" decoding="async">
+      <figcaption>Presenting my research alongside a tabletop demonstration.</figcaption>
+    </figure>
+  </div>
+  <div class="publication-list">
+    <article class="citation" id="cislunar-mdo"><p class="label">Conference paper · AAS GN&amp;C · 2026</p><h3>Cislunar Spacecraft System Optimization for Uncooperative Target Tracking Subject to State Uncertainty</h3><p>H. Tidmore, I. M. Down, and M. Majji.</p><p>We used tracking performance under uncertainty to inform CubeSat design trades across the optical payload, battery, solar power, mass, and volume.</p><a class="citation-link" href="https://www.researchgate.net/publication/400929762_Cislunar_Spacecraft_System_Optimization_for_Uncooperative_Target_Tracking_Subject_to_State_Uncertainty">Read the paper <span aria-hidden="true">↗</span></a></article>
+    <article class="citation"><p class="label">Master’s thesis · Texas A&amp;M · 2025</p><h3>Optimization and Robotics for Emulation of Advanced Spacecraft GN&amp;C Concepts</h3><p>Connects spacecraft design under uncertainty, multibody simulation, and closed-loop hardware testing.</p><a class="citation-link" href="https://www.researchgate.net/publication/400072434_OPTIMIZATION_AND_ROBOTICS_FOR_EMULATION_OF_ADVANCED_SPACECRAFT_GNC_CONCEPTS">Read the thesis <span aria-hidden="true">↗</span></a></article>
+    <article class="citation"><p class="label">Conference paper · AAS/AIAA GN&amp;C · 2025</p><h3>6-DOF Motion Emulation Platform for Low Overhead Applications: Design and Verification</h3><p>H. Tidmore, B. Ingalls, A. H. Khowaja, and M. Majji.</p><a class="citation-link" href="https://lasr.tamu.edu/research-clone/">View the citation on LASR’s website <span aria-hidden="true">↗</span></a></article>
+    <article class="citation"><p class="label">Conference paper · IEEE Ubiquitous Robots · 2025</p><h3>Validation of In-Space Servicing, Assembly, and Manufacturing Missions Using Simscape Multibody</h3><p>H. Tidmore, E. Hilburn, D. van Wijk, and M. Majji.</p><a class="citation-link" href="https://doi.org/10.1109/UR65550.2025.11078121">Read the IEEE paper <span aria-hidden="true">↗</span></a></article>
+  </div>
+</section>
+<section id="service" class="section service" aria-labelledby="service-title">
+  <div class="section-heading"><p class="label"><span class="section-index">08</span> Volunteer outreach</p><h2 id="service-title">Service</h2></div>
+  <div class="service-copy">
+    <p class="label">Texas A&amp;M · Department of Aerospace Engineering</p>
+    <h3>Aerospace Ambassador</h3>
+    <p>I volunteer on behalf of the aerospace department to speak with high school students, aspiring engineers, and incoming aerospace students. I explain what aerospace engineers do and share practical advice on choosing classes, getting involved, and finding a path into the field.</p>
+  </div>
+</section>
+</main>
+<footer class="wrap site-footer"><span>Haru Tidmore · Aerospace engineering</span><a href="#main">Back to top <span aria-hidden="true">↑</span></a></footer>
+</body>
+</html>
